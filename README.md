@@ -1,4 +1,11 @@
-# 🏦 Loan Approval Predictor
+![Python](https://img.shields.io/badge/Python-3.10-blue?logo=python)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-1.3-orange?logo=scikit-learn)
+![Gradio](https://img.shields.io/badge/Gradio-4.0-purple)
+![License](https://img.shields.io/badge/License-MIT-green)
+
+
+
+#  LA Predictor
 
 A machine learning web app that predicts whether a loan application will be **approved or denied**, based on applicant financial data.
 
